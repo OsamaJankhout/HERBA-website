@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>search</title>
+    <link rel="stylesheet" href="reset.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <script src="https://kit.fontawesome.com/287621e81f.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="website.css">
+</head>
+
+<body>
+    <div id="container2">
+        <header class="homeHeader">
+            <div class="nav">
+                <a href="http://127.0.0.1:5500/Home.html#"><i class="fa-solid fa-house"></i> Home</a>
+                <a href="http://127.0.0.1:5500/search.html"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+                <div class="dropDown">
+                    <a href="#" class="drop-btn"><i class="fa-solid fa-leaf"></i> Recipe</a>
+                    <div class="drop-down" id="my-drop-down">
+                        <a href="http://127.0.0.1:5500/Maincourse.html">Main course</a>
+            <a href="http://127.0.0.1:5500/dessert.html">Dessert</a>
+            <a href="http://127.0.0.1:5500/vegan.html">Vegan</a>
+                    </div>
+                </div>
+                <a href="http://127.0.0.1:5500/Account.html"><i class="fa-solid fa-user"></i> Account</a>
+            </div>
+            <div class="welcome">
+                Welcome to Herba!
+            </div>
+        </header>
+        <br>
+        <main>
+            <form class="forms">
+                <label>Looking for something?</label>
+                <br>
+                <input type="text" size="50" id="searchBar" placeholder="Search">
+            </form>
+            <br>
+            <p>Here are some random recipes you might be interested in!</p>
+
+            <div class="search-recipe">
+                <div class="card" style="width: 18rem;">
+                    <img src="recipe1.webp" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">Pizza with vegies</h5>
+                        <p class="card-text">A delicious pizza with vegies.</p>
+                        <p>Tags: vegan</p>
+                        <a href="#" class="btn btn-primary" id="btn1">Save post</a>
+                    </div>
+                </div>
+                <div class="card" style="width: 18rem;">
+                    <img src="recipe2.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">potatoes with tomato and herbs</h5>
+                        <p class="card-text">a good and healthy potato dish.</p>
+                        <p>Tags: main course</p>
+                        <a href="#" class="btn btn-primary" id="btn1">Save post</a>
+                    </div>
+                </div>
+                <div class="card" style="width: 18rem;">
+                    <img src="Strawberry-Cake.jpg" class="card-img-top" alt="..." height="300px">
+                    <div class="card-body">
+                        <h5 class="card-title">cake</h5>
+                        <p class="card-text">a delicious strawberry cake.</p>
+                        <p>Tags: dessert</p>
+                        <a href="#" class="btn btn-primary" id="btn1">Save post</a>
+                    </div>
+                </div>
+                <div class="card" style="width: 18rem;">
+                    <img src="recipe3.jpg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">salad</h5>
+                        <p class="card-text">A healthy and refreshing salad.</p>
+                        <p>Tags: vegan</p>
+                        <a href="#" class="btn btn-primary" id="btn1">Save post</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+    <script src="website.js"></script>
+</body>
+<br>
+<hr>
+<footer id="footer">
+    <p>All rights reserved ©</p>
+    <p>Contact us: 0799054900</p>
+    <p>Feel free to email us any issues that you might counter at herba@gmail.com</p>
+</footer>
